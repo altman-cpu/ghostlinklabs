@@ -58,6 +58,10 @@ bash run_venv.sh bridge
 - Peer streams real machine temperature at 1 Hz; if no sensors are found, it logs an error and keeps trying.
 - All logs go under `.logs/`; pids (non-tmux mode) under `.run/`.
 
+## Product principles
+
+GhostLink aims to be a clear, respectful assistant that keeps people in control. See [Trust, Hospitality, and Shared Value](TRUST_AND_HOSPITALITY.md) for practical principles on consent, privacy, financial actions, and identity/likeness. These are a product direction; individual features should not be represented as meeting them until verified.
+
 ## Package Structure
 
 The `ghostlink` package includes:
